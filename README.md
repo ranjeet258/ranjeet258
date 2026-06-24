@@ -2,19 +2,22 @@
 
 <h3 align="center">AI/ML Engineer | Data Science Enthusiast | B.Tech @ NIT Jamshedpur</h3>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ranjeet-gupta-9a705827b/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/ranjeetgupta">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:ranjeetkrgupta258@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<div align="center">
 
----
+<a href="https://ranjeetgupta.vercel.app">
+  <img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/ranjeet-gupta-9a705827b/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://www.kaggle.com/ranjeet258">
+  <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
+</a>
+<a href="mailto:ranjeetgupta.work@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
 
 ## 🚀 About Me
 
@@ -22,11 +25,10 @@ I am a B.Tech student at **National Institute of Technology (NIT) Jamshedpur** w
 
 My primary focus is building intelligent systems that leverage **Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Multi-Agent Architectures, Machine Learning, and Data Analytics** to solve real-world problems. I enjoy working across the entire AI lifecycle—from data processing and model development to deployment and MLOps.
 
-* 🎓 B.Tech, National Institute of Technology Jamshedpur
+* 🎓 B.Tech, National Institute of Technology Jamshedpur (India)
 * 🤖 Interested in AI Engineering, Machine Learning, Data Science, and Generative AI
 * 🌱 Currently exploring Advanced LLM Systems, Agentic AI, and Scalable ML Infrastructure
-* 📍 Jharkhand, India
-* 📫 Reach me at: **[ranjeetkrgupta258@gmail.com](mailto:ranjeetkrgupta258@gmail.com)**
+* 📫 Reach me at: **[ranjeetgupta.work@gmail.com](mailto:ranjeetgupta.work@gmail.com)**
 
 ---
 
@@ -112,7 +114,3 @@ My primary focus is building intelligent systems that leverage **Large Language 
 ## 🤝 Let's Connect
 
 I'm always interested in collaborating on AI, ML, Data Science, and Open Source projects.
-
-📧 **Email:** [ranjeetkrgupta258@gmail.com](mailto:ranjeetkrgupta258@gmail.com)
-💼 **LinkedIn:** https://www.linkedin.com/in/ranjeet-gupta-9a705827b/
-🐙 **GitHub:** https://github.com/ranjeetgupta
