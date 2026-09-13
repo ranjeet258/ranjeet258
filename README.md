@@ -135,21 +135,6 @@ class RanjeetGupta:
 
 ---
 
-## 🎯 Areas of Interest
-
-| | |
-|---|---|
-| 🤖 | Generative AI & LLM Applications |
-| 🕸️ | Agentic & Multi-Agent AI Systems |
-| 📚 | Retrieval-Augmented Generation (RAG) |
-| ⚙️ | LLM Fine-Tuning & Optimization — LoRA, QLoRA, RLHF, Quantization, Distillation |
-| 🧠 | Machine Learning & Deep Learning |
-| 📊 | Data Science & Predictive Analytics |
-| 🚀 | MLOps & Scalable AI Infrastructure |
-| 🗣️ | Applied NLP |
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
