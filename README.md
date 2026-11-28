@@ -132,37 +132,3 @@ class RanjeetGupta:
 </td>
 </tr>
 </table>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=ranjeet258&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ranjeet258&layout=compact&theme=tokyonight&hide_border=true" width="34%" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ranjeet258&theme=tokyonight&hide_border=true" width="49%" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm always open to collaborating on AI, ML, Data Science, and Open Source projects — feel free to reach out.
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/ranjeet-gupta-9a705827b/">
-  <img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:ranjeetgupta.work@gmail.com">
-  <img src="https://img.shields.io/badge/Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=ranjeet258&style=flat-square&color=3498DB)
-
-</div>
